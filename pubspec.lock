@@ -81,7 +81,7 @@ packages:
     description:
       path: "."
       ref: HEAD
-      resolved-ref: "5d4b66e347a63c720c33fe8f4947bf66b50eae6e"
+      resolved-ref: d4f04919aded87f0a1a8953127dd0fce21761ed5
       url: "https://github.com/kumsumit/firebase_crashlytics_platform_interface.git"
     source: git
     version: "3.8.23"

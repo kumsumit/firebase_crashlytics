@@ -57,7 +57,7 @@
     },
     {
       "name": "firebase_crashlytics_platform_interface",
-      "rootUri": "file:///Users/amitsharan/.pub-cache/git/firebase_crashlytics_platform_interface-5d4b66e347a63c720c33fe8f4947bf66b50eae6e/",
+      "rootUri": "file:///Users/amitsharan/.pub-cache/git/firebase_crashlytics_platform_interface-d4f04919aded87f0a1a8953127dd0fce21761ed5/",
       "packageUri": "lib/",
       "languageVersion": "3.12"
     },
@@ -201,8 +201,8 @@
     }
   ],
   "generator": "pub",
-  "generatorVersion": "3.12.1",
+  "generatorVersion": "3.12.2",
   "flutterRoot": "file:///Users/amitsharan/development/flutter",
-  "flutterVersion": "3.45.0-1.0.pre-45",
+  "flutterVersion": "3.44.2",
   "pubCache": "file:///Users/amitsharan/.pub-cache"
 }
