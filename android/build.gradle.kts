@@ -36,24 +36,24 @@ fun getRootProjectExtOrCoreProperty(
         ?: throw GradleException("Property '$name' not found")
 }
 
-val rootCompileSdk: Int by extra
-val rootMinSdk: Int by extra
-val rootJavaVersion: JavaVersion by extra
+val compileSdk: Int by extra
+val minSdk: Int by extra
+val javaVersion: JavaVersion by extra
 
 android {
     namespace = "io.flutter.plugins.firebase.crashlytics"
 
-    compileSdk = rootCompileSdk
+    compileSdk = compileSdk
 
     defaultConfig {
-        minSdk = rootMinSdk
+        minSdk = minSdk
         testInstrumentationRunner =
             "androidx.test.runner.AndroidJUnitRunner"
     }
 
     compileOptions {
-        sourceCompatibility = rootJavaVersion
-        targetCompatibility = rootJavaVersion
+        sourceCompatibility = javaVersion
+        targetCompatibility = javaVersion
     }
 
     buildFeatures {

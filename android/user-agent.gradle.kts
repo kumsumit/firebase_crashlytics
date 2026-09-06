@@ -1,4 +1,3 @@
-import com.android.build.api.dsl.LibraryExtension
 import java.io.File
 
 val libraryName = "flutter-fire-cls"
@@ -18,7 +17,7 @@ val libraryVersionName = run {
     }
 }
 
-extensions.configure<LibraryExtension> {
+android {
     defaultConfig {
         buildConfigField("String", "LIBRARY_VERSION", "\"$libraryVersionName\"")
         buildConfigField("String", "LIBRARY_NAME", "\"$libraryName\"")
