@@ -8,13 +8,21 @@ environment:
 
 dependencies:
   firebase_analytics:
-    git: https://github.com/kumsumit/firebase_analytics.git
+    path: ../../../firebase_analytics/firebase_analytics
   firebase_core:
-    git: https://github.com/kumsumit/firebase_core.git
+    path: ../../../firebase_core/firebase_core
   firebase_crashlytics:
-    git: https://github.com/kumsumit/firebase_crashlytics.git
+    path: ..
   flutter:
     sdk: flutter
+
+dependency_overrides:
+  firebase_core:
+    path: ../../../firebase_core/firebase_core
+  firebase_core_platform_interface:
+    path: ../../../firebase_core/firebase_core_platform_interface
+  firebase_crashlytics_platform_interface:
+    path: ../firebase_crashlytics_platform_interface
 
 dev_dependencies:
   flutter_test:
